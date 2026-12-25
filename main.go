@@ -806,6 +806,9 @@ func (m model) focusFromClick(mouse tea.Mouse) (model, tea.Cmd) {
 }
 
 func (m model) startRequestModel() (model, tea.Cmd) {
+	if m.loading {
+		return m, nil
+	}
 	m.saveConfig()
 	cfg, err := m.requestConfig()
 	if err != nil {

@@ -1,4 +1,4 @@
-module main
+module github.com/ESHAYAT102/api-client-tui
 
 go 1.26.3
 
